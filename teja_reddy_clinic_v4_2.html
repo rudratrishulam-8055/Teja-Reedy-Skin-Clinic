@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teja Reddy Skin Clinic – Hanamkonda</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --p50:#FFF5EE;--p100:#FFE8D6;--p200:#FFCBA8;--p300:#FFAA78;--p400:#F28050;--p500:#E06030;
+  --b100:#F0E0D0;--b200:#D4B49A;--b300:#B8896A;--b400:#8B5E3C;--b500:#5C3520;--b600:#3A1F0D;
+  --cream:#FDF8F3;--td:#2C1A0E;--tm:#6B4226;--tl:#A07850;
+  --success:#4CAF50;--danger:#E53935;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--td);overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:13px 48px;background:rgba(253,248,243,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--b100);transition:box-shadow .3s}
+.nav-logo-wrap{display:flex;align-items:center;gap:11px}
+.nav-logo-box{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--p200),var(--b200));display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--b500);border:2px solid var(--b200);flex-shrink:0;overflow:hidden}
+.nav-logo-box img{width:100%;height:100%;object-fit:cover;display:none}
+.nav-logo-text{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--b500);line-height:1.2}
+.nav-logo-text span{display:block;font-size:10px;font-weight:300;letter-spacing:.15em;text-transform:uppercase;color:var(--tl);font-family:'DM Sans',sans-serif}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{text-decoration:none;font-size:13px;color:var(--tm);transition:color .2s;letter-spacing:.04em}
+.nav-links a:hover{color:var(--p400)}
+.nav-right{display:flex;gap:9px;align-items:center}
+.nav-btn{padding:9px 20px;border-radius:28px;font-size:13px;font-weight:500;cursor:pointer;border:none;font-family:'DM Sans',sans-serif;transition:all .2s;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn-admin{background:transparent;color:var(--b400);border:1.5px solid var(--b300)}
+.btn-admin:hover{background:var(--p50)}
+.btn-book{background:var(--b400);color:white;box-shadow:0 4px 14px rgba(139,94,60,.25)}
+.btn-book:hover{background:var(--b500);transform:translateY(-1px)}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 50%,var(--p100) 0%,transparent 70%),radial-gradient(ellipse 40% 40% at 20% 80%,var(--b100) 0%,transparent 60%)}
+.hero-bg::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;border:1px solid var(--p200);top:-100px;right:-50px;opacity:.5}
+.hero-bg::after{content:'';position:absolute;width:320px;height:320px;border-radius:50%;border:1px solid var(--b200);bottom:60px;left:60px;opacity:.4}
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:130px 52px 80px;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;background:var(--p100);border:1px solid var(--p200);padding:5px 15px;border-radius:28px;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--b400);width:fit-content;margin-bottom:26px;animation:fadeUp .8s ease both}
+.hero-badge::before{content:'✦';font-size:9px;color:var(--p400)}
+h1.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,5vw,66px);font-weight:300;line-height:1.1;color:var(--b600);margin-bottom:10px;animation:fadeUp .8s .1s ease both}
+h1.hero-title em{font-style:italic;color:var(--p500)}
+.hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(16px,2vw,22px);font-weight:300;font-style:italic;color:var(--tl);margin-bottom:22px;animation:fadeUp .8s .2s ease both}
+.hero-desc{font-size:15px;line-height:1.75;color:var(--tm);max-width:420px;margin-bottom:34px;animation:fadeUp .8s .3s ease both}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;animation:fadeUp .8s .4s ease both}
+.btn-p{background:var(--b400);color:#fff;padding:13px 32px;border-radius:38px;font-size:14px;font-weight:500;text-decoration:none;transition:all .2s;box-shadow:0 4px 20px rgba(139,94,60,.3)}
+.btn-p:hover{background:var(--b500);transform:translateY(-2px)}
+.btn-s{background:transparent;color:var(--b400);padding:13px 32px;border-radius:38px;font-size:14px;font-weight:500;text-decoration:none;border:1.5px solid var(--b300);transition:all .2s}
+.btn-s:hover{background:var(--p100)}
+/* WhatsApp quick button */
+.btn-wa{background:#25D366;color:#fff;padding:13px 28px;border-radius:38px;font-size:14px;font-weight:500;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.btn-wa:hover{background:#1ebe5a;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:30px;margin-top:44px;padding-top:26px;border-top:1px solid var(--b100);animation:fadeUp .8s .5s ease both}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600;color:var(--b500);line-height:1}
+.stat-label{font-size:11px;color:var(--tl);letter-spacing:.06em;margin-top:3px}
+.hero-right{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;padding:100px 44px 80px 0;animation:fadeIn 1.2s .3s ease both}
+.hero-card{background:white;border-radius:22px;padding:34px;box-shadow:0 24px 80px rgba(92,53,32,.12);max-width:375px;width:100%;position:relative}
+.hero-card::before{content:'';position:absolute;top:-11px;right:-11px;width:100%;height:100%;border:1.5px solid var(--p200);border-radius:26px;z-index:-1}
+.doc-av{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--p200),var(--b200));display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:var(--b500);margin-bottom:13px;border:3px solid white;box-shadow:0 4px 16px rgba(139,94,60,.2)}
+.doc-name{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--b600)}
+.doc-deg{font-size:11px;color:var(--tl);letter-spacing:.05em;margin-bottom:14px}
+.specs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.spec{background:var(--p50);border:1px solid var(--p200);padding:4px 12px;border-radius:18px;font-size:11px;color:var(--b400);font-weight:500}
+.cinfo{border-top:1px solid var(--b100);padding-top:16px}
+.crow{display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;font-size:12px;color:var(--tm);line-height:1.5}
+.cicon{color:var(--p400);font-size:12px;margin-top:1px;flex-shrink:0}
+.fp{position:absolute;background:white;border-radius:14px;padding:8px 14px;box-shadow:0 8px 30px rgba(92,53,32,.14);display:flex;align-items:center;gap:8px;font-size:11px;color:var(--td);font-weight:500;white-space:nowrap}
+.fp-dot{width:7px;height:7px;border-radius:50%;background:var(--success);flex-shrink:0}
+.fp1{top:118px;left:-18px;animation:float 3s ease-in-out infinite}
+.fp2{bottom:118px;right:-10px;animation:float 3s .8s ease-in-out infinite}
+
+/* SECTION COMMON */
+.sec{padding:88px 52px}
+.sec-label{font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--p400);margin-bottom:9px}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,48px);font-weight:300;color:var(--b600);line-height:1.15;margin-bottom:13px}
+.sec-title em{font-style:italic}
+.sec-desc{font-size:15px;color:var(--tl);max-width:520px;line-height:1.7}
+
+/* SERVICES */
+.svcs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.svc-card{background:white;border-radius:18px;padding:26px 20px;border:1px solid var(--b100);transition:all .3s;cursor:pointer;position:relative;overflow:hidden}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--p300),var(--b300));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.svc-card:hover{transform:translateY(-5px);box-shadow:0 14px 44px rgba(139,94,60,.11)}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-icon{width:48px;height:48px;border-radius:13px;background:var(--p50);border:1px solid var(--p200);display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:16px}
+.svc-name{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--b600);margin-bottom:6px}
+.svc-desc{font-size:13px;color:var(--tl);line-height:1.6;margin-bottom:14px}
+.svc-price{font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--b400);font-weight:600}
+.svc-price span{font-size:11px;font-family:'DM Sans',sans-serif;color:var(--tl);font-weight:400}
+
+/* BEFORE/AFTER GALLERY */
+.gallery-sec{padding:88px 52px;background:var(--p50)}
+.gal-tab-btn{padding:10px 24px;font-size:13px;font-weight:500;color:var(--tl);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .2s;font-family:'DM Sans',sans-serif;background:none;border-top:none;border-left:none;border-right:none}
+.gal-tab-btn.active{color:var(--b400);border-bottom-color:var(--b400)}
+.gal-tab-btn:hover{color:var(--b400)}
+/* CLINIC PHOTO GRID */
+.clinic-photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.clinic-photo-card{border-radius:14px;overflow:hidden;aspect-ratio:1;background:var(--b100);cursor:pointer;transition:all .3s;position:relative;border:1px solid var(--b100)}
+.clinic-photo-card:hover{transform:scale(1.03);box-shadow:0 12px 36px rgba(139,94,60,.15)}
+.clinic-photo-card img{width:100%;height:100%;object-fit:cover;display:block}
+.clinic-photo-card .photo-emoji{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:40px;background:linear-gradient(135deg,var(--p100),var(--b100))}
+.clinic-photo-card .photo-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(58,31,13,.7));color:white;font-size:11px;padding:18px 10px 8px;text-align:center}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.ba-card{background:white;border-radius:20px;overflow:hidden;border:1px solid var(--b100);transition:all .3s;cursor:pointer}
+.ba-card:hover{transform:translateY(-4px);box-shadow:0 14px 44px rgba(139,94,60,.12)}
+.ba-images{display:grid;grid-template-columns:1fr 1fr;position:relative;height:200px}
+.ba-img{width:100%;height:100%;object-fit:cover;display:flex;align-items:center;justify-content:center;font-size:32px}
+.ba-before{background:linear-gradient(135deg,#f5e6d8,#e8ceb8);border-right:2px solid white}
+.ba-after{background:linear-gradient(135deg,#fde8d8,#f5c4a0)}
+.ba-label{position:absolute;bottom:8px;padding:3px 10px;border-radius:10px;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.ba-label.before{left:8px;background:rgba(92,53,32,.7);color:white}
+.ba-label.after{right:8px;background:rgba(242,128,80,.9);color:white}
+.ba-divider{position:absolute;left:50%;top:0;bottom:0;width:2px;background:white;z-index:2}
+.ba-info{padding:16px 18px}
+.ba-treatment{font-size:12px;font-weight:500;color:var(--b400);letter-spacing:.05em;text-transform:uppercase;margin-bottom:3px}
+.ba-desc{font-size:13px;color:var(--tl);line-height:1.5}
+.ba-sessions{font-size:11px;color:var(--p400);margin-top:6px;font-weight:500}
+/* Gallery upload in admin */
+.gallery-upload-area{border:1.5px dashed var(--p300);border-radius:14px;padding:20px;background:var(--p50);text-align:center;cursor:pointer;transition:background .2s}
+.gallery-upload-area:hover{background:var(--p100)}
+.gallery-upload-area input{display:none}
+.gallery-items{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.gallery-thumb{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1;background:var(--b100);border:1px solid var(--b200)}
+.gallery-thumb img{width:100%;height:100%;object-fit:cover}
+.gallery-thumb .del-t{position:absolute;top:4px;right:4px;background:rgba(229,57,53,.85);color:white;border:none;border-radius:6px;width:22px;height:22px;cursor:pointer;font-size:12px;display:flex;align-items:center;justify-content:center}
+.thumb-label-row{display:flex;gap:6px;margin-top:6px}
+.thumb-label-row input{flex:1;border:1px solid var(--b100);border-radius:7px;padding:5px 8px;font-size:11px;color:var(--td);background:white;outline:none;font-family:'DM Sans',sans-serif}
+
+/* MAP */
+.map-sec{padding:0 52px 88px}
+.map-wrap{border-radius:22px;overflow:hidden;box-shadow:0 14px 56px rgba(139,94,60,.1);border:1px solid var(--b100);position:relative}
+.map-chip{position:absolute;top:18px;left:18px;background:white;border-radius:14px;padding:14px 18px;box-shadow:0 8px 30px rgba(92,53,32,.14);z-index:5;max-width:275px}
+.map-chip-name{font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;color:var(--b600);margin-bottom:3px}
+.map-chip-addr{font-size:11px;color:var(--tl);line-height:1.5;margin-bottom:9px}
+.map-dir{display:inline-flex;align-items:center;gap:5px;background:var(--b400);color:white;padding:7px 14px;border-radius:18px;font-size:12px;font-weight:500;text-decoration:none;transition:background .2s}
+.map-dir:hover{background:var(--b500)}
+iframe.map-f{width:100%;height:360px;border:none;display:block}
+
+/* AI SECTION */
+.ai-sec{background:var(--b600);padding:88px 52px;position:relative;overflow:hidden}
+.ai-sec::before{content:'';position:absolute;width:580px;height:580px;border-radius:50%;background:radial-gradient(circle,rgba(255,170,120,.07) 0%,transparent 70%);top:-190px;right:-90px;pointer-events:none}
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center}
+.ai-feat{display:flex;align-items:flex-start;gap:12px;padding:13px 16px;border-radius:13px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);margin-bottom:10px;transition:background .2s}
+.ai-feat:hover{background:rgba(255,255,255,.09)}
+.ai-fi{width:32px;height:32px;border-radius:9px;background:var(--p400);display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.ai-ft{font-size:13px;font-weight:500;color:var(--p100);margin-bottom:2px}
+.ai-fd{font-size:11px;color:var(--p200);line-height:1.5;opacity:.8}
+.cm{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:22px;backdrop-filter:blur(10px)}
+.ch{display:flex;align-items:center;gap:9px;margin-bottom:18px;padding-bottom:13px;border-bottom:1px solid rgba(255,255,255,.1)}
+.cav{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--p300),var(--b300));display:flex;align-items:center;justify-content:center;font-size:14px}
+.cn{font-size:13px;font-weight:500;color:var(--p100)}
+.cs{font-size:11px;color:var(--p300);display:flex;align-items:center;gap:4px}
+.cs::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--success)}
+.msgs{display:flex;flex-direction:column;gap:11px}
+.msg-b,.msg-u{max-width:84%}
+.msg-b{align-self:flex-start}
+.msg-u{align-self:flex-end}
+.mb{padding:10px 14px;border-radius:14px;font-size:12px;line-height:1.5}
+.msg-b .mb{background:rgba(255,255,255,.1);color:var(--p50);border-bottom-left-radius:3px}
+.msg-u .mb{background:var(--p400);color:white;border-bottom-right-radius:3px}
+.t-rec{margin-top:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,170,120,.22);border-radius:12px;padding:12px}
+.tr-t{font-size:10px;color:var(--p300);font-weight:500;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.tr-row{display:flex;justify-content:space-between;font-size:11px;color:var(--p100);padding:5px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.tr-row:last-child{border-bottom:none}
+.tr-p{color:var(--p300);font-weight:600}
+
+/* BOOKING */
+.book-sec{padding:88px 52px;background:var(--p50)}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:start}
+.form-wrap{background:white;border-radius:22px;padding:38px;box-shadow:0 14px 56px rgba(139,94,60,.09);border:1px solid var(--b100)}
+.form-title{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:var(--b600);margin-bottom:22px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.fg{margin-bottom:15px}
+.fg label{display:block;font-size:10px;font-weight:500;color:var(--tl);letter-spacing:.06em;margin-bottom:4px;text-transform:uppercase}
+.fg input,.fg select,.fg textarea{width:100%;padding:10px 13px;border:1.5px solid var(--b100);border-radius:10px;font-size:13px;color:var(--td);font-family:'DM Sans',sans-serif;background:var(--cream);outline:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--b300)}
+.fg textarea{height:80px;resize:none}
+.submit-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
+.fsub{padding:13px;border-radius:12px;font-size:14px;font-weight:500;font-family:'DM Sans',sans-serif;cursor:pointer;transition:all .2s;border:none;display:flex;align-items:center;justify-content:center;gap:8px}
+.fsub-main{background:var(--b400);color:white}
+.fsub-main:hover{background:var(--b500);transform:translateY(-1px)}
+.fsub-wa{background:#25D366;color:white}
+.fsub-wa:hover{background:#1ebe5a;transform:translateY(-1px)}
+.icard{background:white;border-radius:16px;padding:22px;border:1px solid var(--b100);margin-bottom:13px;display:flex;align-items:flex-start;gap:13px}
+.ii{width:40px;height:40px;border-radius:11px;background:var(--p100);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.it{font-size:13px;font-weight:500;color:var(--b600);margin-bottom:2px}
+.id{font-size:12px;color:var(--tl);line-height:1.6}
+.id a{color:var(--b400);text-decoration:none}
+.id a:hover{text-decoration:underline}
+
+/* FOOTER */
+footer{background:var(--b600);color:var(--p100);padding:52px 52px 28px}
+.fg-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:22px}
+.fl{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--p200);margin-bottom:9px}
+.fd{font-size:12px;color:var(--p300);line-height:1.7;opacity:.8}
+.fct{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--p300);margin-bottom:13px}
+.fl-list{list-style:none}
+.fl-list li{margin-bottom:8px}
+.fl-list a{text-decoration:none;font-size:12px;color:var(--p200);opacity:.7;transition:opacity .2s}
+.fl-list a:hover{opacity:1}
+.fb{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:var(--p300);opacity:.6}
+
+/* CHAT WIDGET */
+.chat-widget{position:fixed;bottom:26px;right:26px;z-index:200}
+.cw-btn{width:56px;height:56px;border-radius:50%;background:var(--b400);box-shadow:0 8px 26px rgba(139,94,60,.4);border:none;cursor:pointer;font-size:22px;display:flex;align-items:center;justify-content:center;color:white;animation:pulse 2.5s ease-in-out infinite;transition:all .2s}
+.cw-btn:hover{background:var(--b500);transform:scale(1.07)}
+.chat-popup{position:absolute;bottom:70px;right:0;width:320px;background:white;border-radius:18px;box-shadow:0 20px 56px rgba(92,53,32,.2);border:1px solid var(--b100);overflow:hidden;display:none;flex-direction:column;max-height:490px}
+.chat-popup.open{display:flex;animation:slideUp .3s ease}
+.cp-head{background:var(--b500);padding:14px 16px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.cph-l{display:flex;align-items:center;gap:9px}
+.cp-av{width:34px;height:34px;border-radius:50%;background:var(--p300);display:flex;align-items:center;justify-content:center;font-size:14px}
+.cp-n{font-size:13px;font-weight:500;color:white}
+.cp-s{font-size:10px;color:var(--p200);display:flex;align-items:center;gap:4px}
+.cp-s::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--success)}
+.cp-x{background:none;border:none;color:rgba(255,255,255,.6);font-size:17px;cursor:pointer;padding:3px 6px;border-radius:6px}
+.cp-x:hover{color:white;background:rgba(255,255,255,.1)}
+.cp-body{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:9px;min-height:170px}
+.cp-bm{background:var(--p50);border-radius:11px;padding:10px 12px;font-size:12px;color:var(--td);line-height:1.55;border-bottom-left-radius:3px;align-self:flex-start;max-width:90%}
+.cp-um{background:var(--b400);color:white;border-radius:11px;padding:10px 12px;font-size:12px;line-height:1.55;border-bottom-right-radius:3px;align-self:flex-end;max-width:86%}
+.cp-opts{display:flex;flex-direction:column;gap:6px}
+.cp-opt{background:white;border:1.5px solid var(--p200);border-radius:9px;padding:8px 12px;font-size:11px;color:var(--b400);cursor:pointer;text-align:left;font-family:'DM Sans',sans-serif;transition:all .2s}
+.cp-opt:hover{background:var(--p50);border-color:var(--p300)}
+.cp-typing-ind{display:flex;align-items:center;gap:4px;padding:10px 12px;background:var(--p50);border-radius:11px;width:52px;border-bottom-left-radius:3px}
+.cp-typing-ind span{width:6px;height:6px;border-radius:50%;background:var(--b300);animation:typeDot 1.2s infinite}
+.cp-typing-ind span:nth-child(2){animation-delay:.2s}
+.cp-typing-ind span:nth-child(3){animation-delay:.4s}
+.cp-rec{background:var(--p50);border:1px solid var(--p200);border-radius:11px;padding:11px;margin-top:3px}
+.cp-rt{font-size:10px;font-weight:500;color:var(--b400);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.cp-rr{display:flex;justify-content:space-between;font-size:11px;color:var(--td);padding:4px 0;border-bottom:1px solid var(--b100)}
+.cp-rr:last-of-type{border-bottom:none}
+.cp-rp{color:var(--b400);font-weight:600}
+.cp-book-now{display:block;width:100%;background:var(--b400);color:white;padding:8px;border-radius:8px;border:none;font-size:12px;font-weight:500;cursor:pointer;margin-top:9px;font-family:'DM Sans',sans-serif;transition:background .2s}
+.cp-book-now:hover{background:var(--b500)}
+.cp-input-row{padding:11px 13px;border-top:1px solid var(--b100);display:flex;gap:7px;flex-shrink:0}
+.cp-input-row input{flex:1;border:1.5px solid var(--b100);border-radius:9px;padding:8px 12px;font-size:12px;font-family:'DM Sans',sans-serif;outline:none;background:var(--cream);color:var(--td)}
+.cp-input-row input:focus{border-color:var(--b300)}
+.cp-send{width:32px;height:32px;border-radius:8px;background:var(--b400);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:12px;color:white;flex-shrink:0;transition:background .2s}
+.cp-send:hover{background:var(--b500)}
+
+/* ── ADMIN OVERLAY ── */
+.overlay{position:fixed;inset:0;z-index:400;display:none;align-items:center;justify-content:center;background:rgba(58,31,13,.65);backdrop-filter:blur(6px)}
+.overlay.open{display:flex;animation:fadeIn .25s ease}
+
+/* LOGIN MODAL */
+.login-modal{background:white;border-radius:22px;width:min(420px,92vw);padding:44px;box-shadow:0 40px 100px rgba(58,31,13,.3);text-align:center}
+.login-logo{width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,var(--p200),var(--b200));display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--b500);margin:0 auto 20px;border:2px solid var(--b200)}
+.login-title{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:var(--b600);margin-bottom:6px}
+.login-sub{font-size:13px;color:var(--tl);margin-bottom:28px}
+.login-fg{margin-bottom:14px;text-align:left}
+.login-fg label{display:block;font-size:11px;font-weight:500;color:var(--tl);letter-spacing:.06em;margin-bottom:5px;text-transform:uppercase}
+.login-fg input{width:100%;padding:12px 14px;border:1.5px solid var(--b100);border-radius:11px;font-size:14px;color:var(--td);font-family:'DM Sans',sans-serif;background:var(--cream);outline:none;transition:border-color .2s}
+.login-fg input:focus{border-color:var(--b300)}
+.login-err{color:var(--danger);font-size:12px;margin-bottom:10px;display:none}
+.login-btn{width:100%;background:var(--b400);color:white;padding:13px;border-radius:12px;border:none;font-size:15px;font-weight:500;font-family:'DM Sans',sans-serif;cursor:pointer;transition:all .2s}
+.login-btn:hover{background:var(--b500)}
+.login-cancel{background:none;border:none;color:var(--tl);font-size:13px;cursor:pointer;margin-top:14px;font-family:'DM Sans',sans-serif}
+.login-cancel:hover{color:var(--b400)}
+
+/* ADMIN PANEL */
+.admin-panel{background:white;border-radius:22px;width:min(960px,96vw);max-height:92vh;overflow-y:auto;box-shadow:0 40px 100px rgba(58,31,13,.3)}
+.ap-head{padding:24px 32px 18px;border-bottom:1px solid var(--b100);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:white;border-radius:22px 22px 0 0;z-index:1}
+.ap-title{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:var(--b600)}
+.ap-sub{font-size:12px;color:var(--tl);margin-top:2px}
+.ap-head-right{display:flex;align-items:center;gap:10px}
+.ap-logout{background:none;border:1px solid var(--b200);color:var(--tl);padding:7px 14px;border-radius:20px;font-size:12px;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s}
+.ap-logout:hover{background:var(--p50);color:var(--b400)}
+.ap-close{background:none;border:none;font-size:20px;color:var(--tl);cursor:pointer;padding:4px;border-radius:7px;transition:background .2s}
+.ap-close:hover{background:var(--p50)}
+.ap-body{padding:24px 32px}
+.ap-tabs{display:flex;gap:0;border-bottom:2px solid var(--b100);margin-bottom:26px}
+.ap-tab{padding:10px 20px;font-size:13px;font-weight:500;color:var(--tl);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .2s;font-family:'DM Sans',sans-serif;background:none;border-top:none;border-left:none;border-right:none}
+.ap-tab.active{color:var(--b400);border-bottom-color:var(--b400)}
+.ap-tab:hover{color:var(--b400)}
+.ap-section{display:none}
+.ap-section.active{display:block}
+
+/* admin logo */
+.logo-row{display:flex;align-items:center;gap:18px;padding:18px;background:var(--p50);border-radius:14px;border:1.5px dashed var(--p300)}
+.logo-prev{width:68px;height:68px;border-radius:13px;background:linear-gradient(135deg,var(--p200),var(--b200));display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--b500);flex-shrink:0;border:2px solid var(--b200);overflow:hidden;position:relative}
+.logo-prev img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;display:none}
+.logo-info h4{font-size:13px;font-weight:500;color:var(--b600);margin-bottom:3px}
+.logo-info p{font-size:11px;color:var(--tl);margin-bottom:10px;line-height:1.5}
+.up-btn{background:var(--b400);color:white;padding:8px 18px;border-radius:18px;font-size:12px;font-weight:500;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s}
+.up-btn:hover{background:var(--b500)}
+
+/* admin treatments */
+.tbl{width:100%;border-collapse:collapse;border-radius:13px;overflow:hidden;border:1px solid var(--b100)}
+.tbl th{background:var(--p50);padding:11px 14px;text-align:left;font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--b400);border-bottom:1px solid var(--b100)}
+.tbl td{padding:12px 14px;border-bottom:1px solid var(--b100);font-size:13px;color:var(--td);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:none}
+.tbl tr:hover td{background:var(--p50)}
+.pi{width:100px;border:1.5px solid var(--b100);border-radius:8px;padding:6px 9px;font-size:13px;color:var(--td);font-family:'DM Sans',sans-serif;background:white;outline:none;transition:border-color .2s}
+.pi:focus{border-color:var(--b300)}
+.sv-btn{background:var(--b400);color:white;padding:6px 14px;border-radius:8px;font-size:11px;font-weight:500;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s;white-space:nowrap}
+.sv-btn:hover{background:var(--b500)}
+.sv-btn.ok{background:var(--success)}
+.db-btn{background:none;border:none;color:#E57373;cursor:pointer;font-size:13px;padding:4px 7px;border-radius:5px;transition:background .2s}
+.db-btn:hover{background:#FFEBEE}
+.add-row{display:grid;grid-template-columns:60px 1fr 2fr 100px auto;gap:9px;padding:14px;background:var(--p50);border-radius:13px;border:1.5px dashed var(--p300);margin-top:12px;align-items:end}
+.arl{font-size:10px;font-weight:500;color:var(--tl);margin-bottom:4px;text-transform:uppercase;letter-spacing:.06em}
+.ari{border:1.5px solid var(--b100);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--td);font-family:'DM Sans',sans-serif;background:white;outline:none;width:100%;transition:border-color .2s}
+.ari:focus{border-color:var(--b300)}
+.add-t-btn{background:var(--p400);color:white;padding:9px 16px;border-radius:8px;font-size:12px;font-weight:500;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap;height:36px;align-self:end}
+.add-t-btn:hover{background:var(--p500)}
+
+/* admin appointments */
+.appt-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.appt-stat{background:var(--p50);border-radius:12px;padding:16px;border:1px solid var(--b100);text-align:center}
+.appt-stat-n{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:var(--b500)}
+.appt-stat-l{font-size:11px;color:var(--tl);margin-top:3px}
+.appt-table{width:100%;border-collapse:collapse;border-radius:12px;overflow:hidden;border:1px solid var(--b100);font-size:12px}
+.appt-table th{background:var(--p50);padding:10px 12px;text-align:left;font-size:10px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--b400);border-bottom:1px solid var(--b100)}
+.appt-table td{padding:11px 12px;border-bottom:1px solid var(--b100);color:var(--td);vertical-align:middle}
+.appt-table tr:last-child td{border-bottom:none}
+.appt-table tr:hover td{background:var(--p50)}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.badge-new{background:#E8F5E9;color:#2E7D32}
+.badge-conf{background:#E3F2FD;color:#1565C0}
+.badge-done{background:#F3E5F5;color:#6A1B9A}
+.st-btn{padding:5px 12px;border-radius:16px;font-size:11px;font-weight:500;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s;margin-right:4px}
+.st-conf{background:var(--b400);color:white}
+.st-conf:hover{background:var(--b500)}
+.st-done{background:#E8F5E9;color:#2E7D32}
+.st-done:hover{background:#C8E6C9}
+.st-del{background:#FFEBEE;color:var(--danger)}
+.st-del:hover{background:#FFCDD2}
+.no-appts{text-align:center;padding:40px;color:var(--tl);font-size:14px}
+.appt-filter{display:flex;gap:9px;margin-bottom:16px;flex-wrap:wrap}
+.af-btn{padding:7px 16px;border-radius:20px;font-size:12px;font-weight:500;border:1.5px solid var(--b100);background:white;color:var(--tl);cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s}
+.af-btn.active{background:var(--b400);color:white;border-color:var(--b400)}
+
+/* admin gallery */
+.gal-upload{border:1.5px dashed var(--p300);border-radius:13px;padding:24px;background:var(--p50);text-align:center;cursor:pointer;transition:background .2s}
+.gal-upload:hover{background:var(--p100)}
+.gal-upload p{font-size:13px;color:var(--tl);margin-top:6px}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.gal-item{background:white;border-radius:10px;overflow:hidden;border:1px solid var(--b100);padding-bottom:8px}
+.gal-imgs{display:grid;grid-template-columns:1fr 1fr;height:90px}
+.gal-b{background:linear-gradient(135deg,#f5e6d8,#e8ceb8);display:flex;align-items:center;justify-content:center;font-size:20px;border-right:1px solid white}
+.gal-a{background:linear-gradient(135deg,#fde8d8,#f5c4a0);display:flex;align-items:center;justify-content:center;font-size:20px}
+.gal-b img,.gal-a img{width:100%;height:100%;object-fit:cover}
+.gal-inputs{padding:6px 7px 0}
+.gal-inputs input{width:100%;border:1px solid var(--b100);border-radius:6px;padding:4px 7px;font-size:10px;color:var(--td);font-family:'DM Sans',sans-serif;background:var(--cream);outline:none;margin-bottom:4px}
+.gal-del{display:block;width:calc(100% - 14px);margin:4px 7px 0;background:#FFEBEE;color:var(--danger);border:none;border-radius:6px;padding:4px;font-size:10px;cursor:pointer;font-family:'DM Sans',sans-serif}
+.gal-add-wrap{margin-top:14px;background:var(--p50);border-radius:13px;padding:16px;border:1.5px dashed var(--p300)}
+.gal-add-title{font-size:12px;font-weight:500;color:var(--b400);margin-bottom:12px}
+.gal-add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal-drop{border:1.5px dashed var(--b200);border-radius:9px;height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;background:white;transition:background .2s;font-size:11px;color:var(--tl);gap:4px}
+.gal-drop:hover{background:var(--p100)}
+.gal-drop input{display:none}
+.gal-drop-label{font-size:10px;color:var(--b400);font-weight:500}
+
+.save-all-btn{width:100%;background:var(--b400);color:white;padding:13px;border-radius:13px;font-size:14px;font-weight:500;font-family:'DM Sans',sans-serif;border:none;cursor:pointer;transition:all .2s;margin-top:6px}
+.save-all-btn:hover{background:var(--b500)}
+
+/* TOAST */
+.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--b600);color:white;padding:12px 24px;border-radius:24px;font-size:13px;font-weight:500;z-index:999;opacity:0;transition:opacity .3s;pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pulse{0%,100%{box-shadow:0 8px 26px rgba(139,94,60,.4)}50%{box-shadow:0 8px 38px rgba(139,94,60,.64)}}
+@keyframes slideUp{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:translateY(0)}}
+@keyframes typeDot{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+
+@media(max-width:900px){
+  nav{padding:12px 18px}
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr}
+  .hero-left{padding:108px 20px 40px}
+  .hero-right{display:none}
+  .svcs-grid{grid-template-columns:1fr 1fr}
+  .sec,.gallery-sec,.book-sec,.ai-sec{padding:60px 20px}
+  .map-sec{padding:0 20px 60px}
+  .ai-grid,.book-grid{grid-template-columns:1fr;gap:32px}
+  .fg-grid{grid-template-columns:1fr 1fr}
+  footer{padding:40px 20px 24px}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .ap-body,.ap-head{padding:18px 18px}
+  .add-row{grid-template-columns:1fr 1fr}
+  .appt-stats{grid-template-columns:1fr 1fr}
+  .gal-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo-wrap">
+    <div class="nav-logo-box" id="navLogoBox">
+      <span id="navLogoText">TR</span>
+      <img id="navLogoImg" src="" alt="Logo">
+    </div>
+    <div class="nav-logo-text">Teja Reddy Skin Clinic<span>Skin · Hair · Laser · Allergy</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#ai">AI Consultant</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-btn btn-admin" onclick="openLogin()">⚙ Admin</button>
+    <a href="#book" class="nav-btn btn-book">Book Appointment</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-left">
+    <div class="hero-badge">Hanamkonda's Premier Skin Clinic</div>
+    <h1 class="hero-title">Your Skin Deserves<br><em>Expert Care</em></h1>
+    <p class="hero-sub">Advanced Dermatology in Hanamkonda</p>
+    <p class="hero-desc">Specialised treatments for skin, hair, laser therapy and allergies — delivered with precision and care by Dr. V. Sai Teja Reddy at Bhavani Nagar, Hanumakonda.</p>
+    <div class="hero-actions">
+      <a href="#book" class="btn-p">Book Appointment</a>
+      <a href="#ai" class="btn-s">AI Consultant</a>
+      <a href="https://wa.me/919505440175?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Teja%20Reddy%20Skin%20Clinic." target="_blank" class="btn-wa">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">5000+</div><div class="stat-label">Happy Patients</div></div>
+      <div><div class="stat-num">10+</div><div class="stat-label">Years Experience</div></div>
+      <div><div class="stat-num">20+</div><div class="stat-label">Treatments</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div style="position:relative;width:100%;max-width:375px">
+      <div class="hero-card">
+        <div class="doc-av">SR</div>
+        <div class="doc-name">Dr. V. Sai Teja Reddy</div>
+        <div class="doc-deg">MBBS · MD Dermatology · DVL</div>
+        <div class="specs">
+          <span class="spec">Skin</span><span class="spec">Hair</span>
+          <span class="spec">Laser</span><span class="spec">Allergy</span>
+        </div>
+        <div class="cinfo">
+          <div class="crow"><span class="cicon">📍</span><span>Beside Viihara Grand Hotel, NGO's Colony Main Rd, Bhavani Nagar, Hanumakonda</span></div>
+          <div class="crow"><span class="cicon">📞</span><span>+91 9505440175 | 78424 29699</span></div>
+        </div>
+      </div>
+      <div class="fp fp1"><div class="fp-dot"></div>Clinic Open Now</div>
+      <div class="fp fp2">✨ AI Consultant 24/7</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="sec-label">What We Treat</div>
+  <h2 class="sec-title">Our <em>Specialities</em></h2>
+  <p class="sec-desc">Advanced dermatology, laser procedures and allergy care — all under one roof.</p>
+  <div class="svcs-grid" id="svcsGrid"></div>
+</section>
+
+<!-- CLINIC GALLERY -->
+<section class="gallery-sec" id="gallery">
+  <div class="sec-label">Our Work</div>
+  <h2 class="sec-title">Clinic <em>Gallery</em></h2>
+  <p class="sec-desc">Real patient transformations and clinic photos — results that speak for themselves.</p>
+  <div class="gal-tabs" id="galTabs">
+    <button class="gal-tab-btn active" onclick="switchGalTab('ba',this)">Before &amp; After</button>
+    <button class="gal-tab-btn" onclick="switchGalTab('clinic',this)">Clinic Photos</button>
+  </div>
+  <div id="baGrid" class="gallery-grid"></div>
+  <div id="clinicGrid" class="clinic-photo-grid" style="display:none"></div>
+  <div id="lightbox" onclick="closeLightbox()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:500;align-items:center;justify-content:center;flex-direction:column;gap:16px">
+    <button onclick="closeLightbox()" style="position:absolute;top:20px;right:24px;background:none;border:none;color:white;font-size:32px;cursor:pointer">✕</button>
+    <img id="lbImg" src="" alt="" style="max-width:90vw;max-height:80vh;border-radius:16px;object-fit:contain" onclick="event.stopPropagation()">
+    <div id="lbCaption" style="color:white;font-size:14px;text-align:center;opacity:.8"></div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-sec" id="location">
+  <div style="margin-bottom:26px">
+    <div class="sec-label">Find Us</div>
+    <h2 class="sec-title">Our <em>Location</em></h2>
+    <p class="sec-desc">Right beside Viihara Grand Hotel, Bhavani Nagar, Hanumakonda — easy to reach.</p>
+  </div>
+  <div class="map-wrap">
+    <div class="map-chip">
+      <div class="map-chip-name">Teja Reddy Skin Clinic</div>
+      <div class="map-chip-addr">NGO's Colony Main Rd, Bhavani Nagar, Hanumakonda, Telangana</div>
+      <a class="map-dir" href="https://maps.google.com/?cid=10846279065566391578&entry=gps&g_st=aw" target="_blank">📍 Get Directions</a>
+    </div>
+    <iframe class="map-f" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d951.7!2d79.5675!3d18.0165!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcca44f3e57a5c7%3A0x967268e80e462cda!2sTeja%20Reddy%20Skin%20Clinic!5e0!3m2!1sen!2sin!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Teja Reddy Skin Clinic Location"></iframe>
+  </div>
+</section>
+
+<!-- AI SECTION -->
+<section class="ai-sec" id="ai">
+  <div class="ai-grid">
+    <div>
+      <div class="sec-label" style="color:var(--p300)">Powered by AI</div>
+      <h2 class="sec-title" style="color:var(--p50)">Personal<br><em style="color:var(--p300)">Skin Consultant</em></h2>
+      <p class="sec-desc" style="color:var(--p200);margin-bottom:26px">Describe your problem in Telugu or English. AI analyses, recommends treatment with price, and helps you book.</p>
+      <div class="ai-feat"><div class="ai-fi">🗣️</div><div><div class="ai-ft">Telugu & English Support</div><div class="ai-fd">Talk naturally in your language</div></div></div>
+      <div class="ai-feat"><div class="ai-fi">🔍</div><div><div class="ai-ft">Smart Problem Analysis</div><div class="ai-fd">Identifies condition and recommends treatment</div></div></div>
+      <div class="ai-feat"><div class="ai-fi">💰</div><div><div class="ai-ft">Treatment + Price Shown</div><div class="ai-fd">Know the cost before you visit</div></div></div>
+      <div class="ai-feat"><div class="ai-fi">📅</div><div><div class="ai-ft">One-Click Booking</div><div class="ai-fd">Book or WhatsApp directly from chat</div></div></div>
+    </div>
+    <div>
+      <div class="cm">
+        <div class="ch"><div class="cav">🤖</div><div><div class="cn">AI Skin Consultant</div><div class="cs">Online</div></div></div>
+        <div class="msgs">
+          <div class="msg-b"><div class="mb">Namaste! Meeru skin or hair problem gurinchi cheppandi. Telugu lo kuda okay! 😊</div></div>
+          <div class="msg-u"><div class="mb">Naa face pai pimples, redness untundi</div></div>
+          <div class="msg-b">
+            <div class="mb">Idi Acne Vulgaris kaavachchu. Recommended treatment:</div>
+            <div class="t-rec">
+              <div class="tr-t">Recommended Treatment</div>
+              <div class="tr-row"><span>Acne Consultation</span><span class="tr-p">₹500</span></div>
+              <div class="tr-row"><span>Chemical Peel</span><span class="tr-p">₹1,500</span></div>
+              <div class="tr-row"><span>Prescription</span><span class="tr-p">₹200</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book-sec" id="book">
+  <div class="book-grid">
+    <div class="form-wrap">
+      <div class="form-title">Book an Appointment</div>
+      <div class="frow">
+        <div class="fg"><label>Your Name</label><input type="text" id="f_name" placeholder="Full name"></div>
+        <div class="fg"><label>Phone Number</label><input type="tel" id="f_phone" placeholder="+91 XXXXX XXXXX"></div>
+      </div>
+      <div class="fg"><label>Select Treatment</label><select id="f_treatment"></select></div>
+      <div class="frow">
+        <div class="fg"><label>Preferred Date</label><input type="date" id="f_date"></div>
+        <div class="fg"><label>Preferred Time</label><input type="time" id="f_time"></div>
+      </div>
+      <div class="fg"><label>Describe Your Problem</label><textarea id="f_problem" placeholder="Tell us briefly about your concern..."></textarea></div>
+      <div class="submit-row">
+        <button class="fsub fsub-main" onclick="submitAppointment('website')">✦ Confirm Appointment</button>
+        <button class="fsub fsub-wa" onclick="submitAppointment('whatsapp')">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Book via WhatsApp
+        </button>
+      </div>
+    </div>
+    <div id="contact">
+      <div class="sec-label">Visit Us</div>
+      <h2 class="sec-title" style="margin-bottom:26px">Come <em>Meet Us</em><br>In Hanamkonda</h2>
+      <div class="icard"><div class="ii">📍</div><div><div class="it">Clinic Address</div><div class="id">Beside Viihara Grand Hotel, NGO's Colony Main Road, Bhavani Nagar, Hanumakonda, Telangana</div></div></div>
+      <div class="icard"><div class="ii">📞</div><div><div class="it">Call Us</div><div class="id"><a href="tel:+919505440175">+91 9505440175</a><br><a href="tel:+917842429699">78424 29699</a></div></div></div>
+      <div class="icard"><div class="ii">🕐</div><div><div class="it">Clinic Timings</div><div class="id">Mon–Sat: 9:00 AM–1:00 PM &amp; 5:00–9:00 PM<br>Sunday: By Appointment Only</div></div></div>
+      <div class="icard"><div class="ii">💬</div><div><div class="it">WhatsApp Us</div><div class="id"><a href="https://wa.me/919505440175" target="_blank">Chat on WhatsApp →</a></div></div></div>
+      <div class="icard"><div class="ii">📍</div><div><div class="it">Google Maps</div><div class="id"><a href="https://maps.google.com/?cid=10846279065566391578&entry=gps&g_st=aw" target="_blank">Open in Google Maps →</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fg-grid">
+    <div><div class="fl">Teja Reddy Skin Clinic</div><p class="fd">Hanamkonda's trusted dermatology clinic — expert care for skin, hair, laser and allergy treatments.</p></div>
+    <div><div class="fct">Services</div><ul class="fl-list" id="footerSvcs"></ul></div>
+    <div><div class="fct">Clinic</div><ul class="fl-list"><li><a href="#">About Doctor</a></li><li><a href="#book">Book Appointment</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#ai">AI Consultant</a></li></ul></div>
+    <div><div class="fct">Contact</div><ul class="fl-list"><li><a href="tel:+919505440175">+91 9505440175</a></li><li><a href="tel:+917842429699">78424 29699</a></li><li><a href="https://wa.me/919505440175" target="_blank">WhatsApp Us</a></li></ul></div>
+  </div>
+  <div class="fb"><span>© 2025 Teja Reddy Skin Clinic, Hanamkonda.</span><span>Designed with ✦ for Dr. V. Sai Teja Reddy</span></div>
+</footer>
+
+<!-- AI CHAT WIDGET -->
+<div class="chat-widget">
+  <div class="chat-popup" id="chatPopup">
+    <div class="cp-head">
+      <div class="cph-l"><div class="cp-av">🤖</div><div><div class="cp-n">AI Skin Consultant</div><div class="cp-s">Online 24/7</div></div></div>
+      <button class="cp-x" onclick="toggleChat()">✕</button>
+    </div>
+    <div class="cp-body" id="cpBody">
+      <div class="cp-bm">Namaste! 👋 Meeru skin or hair problem describe cheyandi. Telugu or English — any language okay!</div>
+      <div class="cp-opts" id="cpOpts">
+        <button class="cp-opt" onclick="pickOpt(this)">😟 Face pai pimples / acne</button>
+        <button class="cp-opt" onclick="pickOpt(this)">💇 Hair fall problem</button>
+        <button class="cp-opt" onclick="pickOpt(this)">🌿 Skin allergy / rash</button>
+        <button class="cp-opt" onclick="pickOpt(this)">✨ Laser treatment info</button>
+      </div>
+    </div>
+    <div class="cp-input-row">
+      <input type="text" id="cpIn" placeholder="Type in Telugu or English..." onkeydown="if(event.key==='Enter')sendMsg()">
+      <button class="cp-send" onclick="sendMsg()">➤</button>
+    </div>
+  </div>
+  <button class="cw-btn" onclick="toggleChat()">🤖</button>
+</div>
+
+<!-- LOGIN OVERLAY -->
+<div class="overlay" id="loginOverlay">
+  <div class="login-modal">
+    <div class="login-logo">🔐</div>
+    <div class="login-title">Admin Login</div>
+    <div class="login-sub">Enter your credentials to access the clinic panel</div>
+    <div class="login-fg"><label>Username</label><input type="text" id="loginUser" placeholder="admin" onkeydown="if(event.key==='Enter')doLogin()"></div>
+    <div class="login-fg"><label>Password</label><input type="password" id="loginPass" placeholder="••••••••" onkeydown="if(event.key==='Enter')doLogin()"></div>
+    <div class="login-err" id="loginErr">❌ Wrong username or password</div>
+    <button class="login-btn" onclick="doLogin()">Login to Admin Panel</button>
+    <br><button class="login-cancel" onclick="closeLogin()">Cancel</button>
+  </div>
+</div>
+
+<!-- ADMIN PANEL OVERLAY -->
+<div class="overlay" id="adminOverlay" onclick="if(event.target===this)closeAdmin()">
+  <div class="admin-panel">
+    <div class="ap-head">
+      <div><div class="ap-title">⚙ Admin Panel</div><div class="ap-sub">Teja Reddy Skin Clinic — Website Management</div></div>
+      <div class="ap-head-right">
+        <button class="ap-logout" onclick="doLogout()">🚪 Logout</button>
+        <button class="ap-close" onclick="closeAdmin()">✕</button>
+      </div>
+    </div>
+    <div class="ap-body">
+      <div class="ap-tabs">
+        <button class="ap-tab active" onclick="switchTab('logo',this)">🖼 Logo</button>
+        <button class="ap-tab" onclick="switchTab('treatments',this)">💊 Treatments</button>
+        <button class="ap-tab" onclick="switchTab('appointments',this)">📅 Appointments</button>
+        <button class="ap-tab" onclick="switchTab('gallery',this)">📸 Gallery</button>
+      </div>
+
+      <!-- LOGO TAB -->
+      <div class="ap-section active" id="tab-logo">
+        <div class="logo-row">
+          <div class="logo-prev" id="adminLogoPrev"><span id="adminLogoTxt">TR</span><img id="adminLogoPreviewImg" src="" alt=""></div>
+          <div class="logo-info">
+            <h4>Clinic Logo</h4>
+            <p>Upload PNG or JPG (200×200px recommended).<br>Appears in the top-left corner of your website.</p>
+            <button class="up-btn" onclick="document.getElementById('logoFile').click()">📂 Change Logo</button>
+            <input type="file" id="logoFile" accept="image/*" onchange="uploadLogo(event)">
+          </div>
+        </div>
+      </div>
+
+      <!-- TREATMENTS TAB -->
+      <div class="ap-section" id="tab-treatments">
+        <table class="tbl">
+          <thead><tr><th>Icon</th><th>Treatment</th><th>Description</th><th>Price (₹)</th><th>Save</th><th></th></tr></thead>
+          <tbody id="treatTbody"></tbody>
+        </table>
+        <div class="add-row">
+          <div><div class="arl">Icon</div><input class="ari" type="text" id="nIcon" placeholder="🧴" maxlength="4" style="text-align:center"></div>
+          <div><div class="arl">Name</div><input class="ari" type="text" id="nName" placeholder="Treatment name"></div>
+          <div><div class="arl">Description</div><input class="ari" type="text" id="nDesc" placeholder="Short description"></div>
+          <div><div class="arl">Price (₹)</div><input class="ari" type="number" id="nPrice" placeholder="1000"></div>
+          <div style="align-self:end"><button class="add-t-btn" onclick="addTreatment()">+ Add</button></div>
+        </div>
+        <button class="save-all-btn" style="margin-top:16px" onclick="saveAll()">✦ Save All & Update Website</button>
+      </div>
+
+      <!-- APPOINTMENTS TAB -->
+      <div class="ap-section" id="tab-appointments">
+        <div class="appt-stats" id="apptStats"></div>
+        <div class="appt-filter">
+          <button class="af-btn active" onclick="filterAppts('all',this)">All</button>
+          <button class="af-btn" onclick="filterAppts('new',this)">New</button>
+          <button class="af-btn" onclick="filterAppts('confirmed',this)">Confirmed</button>
+          <button class="af-btn" onclick="filterAppts('done',this)">Done</button>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="appt-table">
+            <thead><tr><th>#</th><th>Name</th><th>Phone</th><th>Treatment</th><th>Date</th><th>Time</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody id="apptTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- GALLERY TAB -->
+      <div class="ap-section" id="tab-gallery">
+        <!-- Before/After add -->
+        <div style="font-size:13px;font-weight:600;color:var(--b500);margin-bottom:10px">📸 Before &amp; After Photos</div>
+        <div class="gal-add-wrap">
+          <div class="gal-add-title">Add New Before &amp; After</div>
+          <div class="gal-add-grid">
+            <div>
+              <div class="arl" style="margin-bottom:5px">Before Photo</div>
+              <label class="gal-drop"><input type="file" accept="image/*" id="beforeFile" onchange="previewGalFile(this,'beforePrev')">📷<span class="gal-drop-label" id="beforePrev">Upload Before</span></label>
+            </div>
+            <div>
+              <div class="arl" style="margin-bottom:5px">After Photo</div>
+              <label class="gal-drop"><input type="file" accept="image/*" id="afterFile" onchange="previewGalFile(this,'afterPrev')">✨<span class="gal-drop-label" id="afterPrev">Upload After</span></label>
+            </div>
+          </div>
+          <div style="margin-top:10px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">
+            <div><div class="arl">Treatment Name</div><input class="ari" type="text" id="galTreat" placeholder="e.g. Acne Treatment"></div>
+            <div><div class="arl">Description</div><input class="ari" type="text" id="galDesc" placeholder="Brief result description"></div>
+            <div><div class="arl">Sessions</div><input class="ari" type="text" id="galSessions" placeholder="e.g. 4 sessions"></div>
+          </div>
+          <button class="add-t-btn" style="margin-top:10px;width:100%" onclick="addGalleryItem()">+ Add Before &amp; After</button>
+        </div>
+        <div class="gal-grid" id="adminGalGrid" style="margin-top:12px"></div>
+
+        <!-- Clinic Photos add -->
+        <div style="font-size:13px;font-weight:600;color:var(--b500);margin:22px 0 10px">🏥 Clinic Photos</div>
+        <div class="gal-add-wrap">
+          <div class="gal-add-title">Add Clinic Photo</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end">
+            <div>
+              <div class="arl" style="margin-bottom:5px">Photo</div>
+              <label class="gal-drop" style="height:60px">
+                <input type="file" accept="image/*" id="clinicPhotoFile" onchange="previewClinicFile(this)">
+                🏥<span class="gal-drop-label" id="clinicPhotoPrev">Upload Photo</span>
+              </label>
+            </div>
+            <div>
+              <div class="arl">Label</div>
+              <input class="ari" type="text" id="clinicPhotoLabel" placeholder="e.g. Reception Area">
+            </div>
+          </div>
+          <button class="add-t-btn" style="margin-top:10px;width:100%" onclick="addClinicPhoto()">+ Add Clinic Photo</button>
+        </div>
+        <div class="gal-grid" id="adminClinicGrid" style="margin-top:12px"></div>
+
+        <button class="save-all-btn" style="margin-top:16px" onclick="saveGallery()">✦ Save Gallery &amp; Update Website</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════ DATA ═══════════════════════════
+const ADMIN_USER = 'tejaadmin';
+const ADMIN_PASS = 'clinic@2025';
+let isLoggedIn = false;
+
+let treatments = [
+  {id:1,icon:'🧴',name:'Skin Care',desc:'Acne, pigmentation, eczema, psoriasis and skin conditions.',price:500},
+  {id:2,icon:'💆',name:'Hair Treatments',desc:'Hair loss, alopecia, PRP therapy and scalp care.',price:800},
+  {id:3,icon:'✨',name:'Laser Therapy',desc:'Laser hair removal, skin resurfacing, dark spot removal.',price:2000},
+  {id:4,icon:'🌿',name:'Allergy Care',desc:'Skin allergies, patch testing, urticaria treatment.',price:600},
+];
+let nxtId = 5;
+
+let appointments = [];
+let nxtApptId = 1;
+
+let galleryItems = [
+  {id:1,beforeEmoji:'😔',afterEmoji:'😊',treatment:'Acne Treatment',desc:'Cleared acne & scars in 6 weeks',sessions:'4 sessions',beforeImg:null,afterImg:null},
+  {id:2,beforeEmoji:'😟',afterEmoji:'🌟',treatment:'Laser Therapy',desc:'Dark spot & pigmentation removal',sessions:'3 sessions',beforeImg:null,afterImg:null},
+  {id:3,beforeEmoji:'😞',afterEmoji:'😄',treatment:'Hair PRP',desc:'Reduced hair fall in 5 sessions',sessions:'5 sessions',beforeImg:null,afterImg:null},
+];
+let clinicPhotos=[
+  {id:1,label:'Reception Area',img:null,emoji:'🏥'},
+  {id:2,label:'Laser Treatment Room',img:null,emoji:'✨'},
+  {id:3,label:'Consultation Room',img:null,emoji:'👨‍⚕️'},
+  {id:4,label:'Our Team',img:null,emoji:'🩺'},
+];
+let nxtGalId=4;let nxtPhotoId=5;
+let beforeFileData=null;let afterFileData=null;let clinicPhotoFile=null;let logoData=null;
+let apptFilter='all';let chatHistory=[];let isChatTyping=false;
+
+// ═══════════════════════════ RENDER SERVICES ═══════════════════════════
+function renderServices(){
+  document.getElementById('svcsGrid').innerHTML=treatments.map(t=>`
+    <div class="svc-card">
+      <div class="svc-icon">${t.icon}</div>
+      <div class="svc-name">${t.name}</div>
+      <div class="svc-desc">${t.desc}</div>
+      <div class="svc-price">₹${t.price.toLocaleString('en-IN')} <span>onwards</span></div>
+    </div>`).join('');
+  document.getElementById('footerSvcs').innerHTML=treatments.map(t=>`<li><a href="#services">${t.name}</a></li>`).join('');
+  document.getElementById('f_treatment').innerHTML=treatments.map(t=>`<option>${t.name}</option>`).join('');
+}
+
+// ═══════════════════════════ GALLERY PUBLIC ═══════════════════════════
+let curGalTab='ba';
+function switchGalTab(tab,btn){
+  curGalTab=tab;
+  document.querySelectorAll('.gal-tab-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('baGrid').style.display=tab==='ba'?'grid':'none';
+  document.getElementById('clinicGrid').style.display=tab==='clinic'?'grid':'none';
+}
+function renderGallery(){
+  // Before/After grid
+  document.getElementById('baGrid').innerHTML=galleryItems.map(g=>`
+    <div class="ba-card">
+      <div class="ba-images" style="cursor:${g.afterImg?'pointer':'default'}" onclick="${g.afterImg?`openLightbox('${g.afterImg}','${g.treatment} — After')`:''}">
+        <div class="ba-before">${g.beforeImg?`<img src="${g.beforeImg}" alt="before">`:`<span style="font-size:36px">${g.beforeEmoji}</span>`}</div>
+        <div class="ba-after">${g.afterImg?`<img src="${g.afterImg}" alt="after">`:`<span style="font-size:36px">${g.afterEmoji}</span>`}</div>
+        <div class="ba-divider"></div>
+        <span class="ba-label before">Before</span>
+        <span class="ba-label after">After</span>
+      </div>
+      <div class="ba-info">
+        <div class="ba-treatment">${g.treatment}</div>
+        <div class="ba-desc">${g.desc}</div>
+        <div class="ba-sessions">⏱ ${g.sessions}</div>
+      </div>
+    </div>`).join('');
+
+  // Clinic photos grid
+  document.getElementById('clinicGrid').innerHTML=clinicPhotos.map(p=>`
+    <div class="clinic-photo-card" onclick="${p.img?`openLightbox('${p.img}','${p.label}')` : ''}">
+      ${p.img?`<img src="${p.img}" alt="${p.label}">`:`<div class="photo-emoji">${p.emoji}</div>`}
+      <div class="photo-label">${p.label}</div>
+    </div>`).join('');
+}
+
+// Lightbox
+function openLightbox(src,caption){
+  const lb=document.getElementById('lightbox');
+  document.getElementById('lbImg').src=src;
+  document.getElementById('lbCaption').textContent=caption||'';
+  lb.style.display='flex';document.body.style.overflow='hidden';
+}
+function closeLightbox(){
+  document.getElementById('lightbox').style.display='none';
+  document.body.style.overflow='';
+}
+
+// ═══════════════════════════ ADMIN GALLERY ═══════════════════════════
+function renderAdminGallery(){
+  // Before/After admin
+  document.getElementById('adminGalGrid').innerHTML=galleryItems.map(g=>`
+    <div class="gal-item">
+      <div class="gal-imgs">
+        <div class="gal-b" style="cursor:pointer;position:relative" title="Click to replace Before photo">
+          ${g.beforeImg?`<img src="${g.beforeImg}" alt="b">`:`<span>${g.beforeEmoji}</span>`}
+          <label style="position:absolute;inset:0;cursor:pointer;opacity:0" title="Replace before photo"><input type="file" accept="image/*" style="display:none" onchange="replaceGalImg(event,${g.id},'before')"></label>
+        </div>
+        <div class="gal-a" style="cursor:pointer;position:relative" title="Click to replace After photo">
+          ${g.afterImg?`<img src="${g.afterImg}" alt="a">`:`<span>${g.afterEmoji}</span>`}
+          <label style="position:absolute;inset:0;cursor:pointer;opacity:0" title="Replace after photo"><input type="file" accept="image/*" style="display:none" onchange="replaceGalImg(event,${g.id},'after')"></label>
+        </div>
+      </div>
+      <div style="font-size:9px;color:var(--tl);text-align:center;padding:3px 0">Click photos to replace</div>
+      <div class="gal-inputs">
+        <input value="${g.treatment}" onchange="galleryItems.find(x=>x.id==${g.id}).treatment=this.value" placeholder="Treatment name">
+        <input value="${g.sessions}" onchange="galleryItems.find(x=>x.id==${g.id}).sessions=this.value" placeholder="e.g. 4 sessions">
+      </div>
+      <button class="gal-del" onclick="delGalItem(${g.id})">🗑 Remove</button>
+    </div>`).join('');
+
+  // Clinic photos admin
+  document.getElementById('adminClinicGrid').innerHTML=clinicPhotos.map(p=>`
+    <div class="gal-item">
+      <div style="height:90px;background:${p.img?'transparent':' linear-gradient(135deg,var(--p100),var(--b100))'};display:flex;align-items:center;justify-content:center;font-size:32px;border-radius:8px 8px 0 0;overflow:hidden;cursor:pointer;position:relative">
+        ${p.img?`<img src="${p.img}" style="width:100%;height:100%;object-fit:cover">`:`${p.emoji}`}
+        <label style="position:absolute;inset:0;cursor:pointer;opacity:0"><input type="file" accept="image/*" style="display:none" onchange="replaceClinicPhoto(event,${p.id})"></label>
+      </div>
+      <div style="font-size:9px;color:var(--tl);text-align:center;padding:3px 0">Click to replace photo</div>
+      <div class="gal-inputs">
+        <input value="${p.label}" onchange="clinicPhotos.find(x=>x.id==${p.id}).label=this.value" placeholder="Photo label">
+      </div>
+      <button class="gal-del" onclick="delClinicPhoto(${p.id})">🗑 Remove</button>
+    </div>`).join('');
+}
+
+function replaceGalImg(e,id,side){
+  const f=e.target.files[0];if(!f)return;
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    const g=galleryItems.find(x=>x.id===id);
+    if(side==='before')g.beforeImg=ev.target.result;
+    else g.afterImg=ev.target.result;
+    renderAdminGallery();renderGallery();showToast('Photo replaced!');
+  };reader.readAsDataURL(f);
+}
+function replaceClinicPhoto(e,id){
+  const f=e.target.files[0];if(!f)return;
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    clinicPhotos.find(x=>x.id===id).img=ev.target.result;
+    renderAdminGallery();renderGallery();showToast('Clinic photo updated!');
+  };reader.readAsDataURL(f);
+}
+function delClinicPhoto(id){
+  if(confirm('Remove this photo?')){clinicPhotos=clinicPhotos.filter(p=>p.id!==id);renderAdminGallery();renderGallery();}
+}
+function delGalItem(id){
+  if(confirm('Remove this gallery item?')){
+    galleryItems=galleryItems.filter(g=>g.id!==id);
+    renderAdminGallery();renderGallery();
+  }
+}
+function previewGalFile(input,spanId){
+  const f=input.files[0];if(!f)return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    document.getElementById(spanId).textContent=f.name.slice(0,18);
+    if(spanId==='beforePrev')beforeFileData=e.target.result;
+    else afterFileData=e.target.result;
+  };reader.readAsDataURL(f);
+}
+function addGalleryItem(){
+  const treat=document.getElementById('galTreat').value.trim();
+  const desc=document.getElementById('galDesc').value.trim();
+  const sessions=document.getElementById('galSessions').value.trim()||'Multiple sessions';
+  if(!treat){showToast('Please enter a treatment name');return;}
+  galleryItems.push({id:nxtGalId++,beforeEmoji:'📸',afterEmoji:'✨',treatment:treat,desc:desc||'Amazing transformation',sessions,beforeImg:beforeFileData,afterImg:afterFileData});
+  beforeFileData=null;afterFileData=null;
+  ['galTreat','galDesc','galSessions'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('beforePrev').textContent='Upload Before';
+  document.getElementById('afterPrev').textContent='Upload After';
+  document.getElementById('beforeFile').value='';
+  document.getElementById('afterFile').value='';
+  renderAdminGallery();renderGallery();showToast('Before/After added!');
+}
+function addClinicPhoto(){
+  const label=document.getElementById('clinicPhotoLabel').value.trim()||'Clinic Photo';
+  if(!clinicPhotoFile){showToast('Please select a photo');return;}
+  clinicPhotos.push({id:nxtPhotoId++,label,img:clinicPhotoFile,emoji:'📷'});
+  clinicPhotoFile=null;
+  document.getElementById('clinicPhotoLabel').value='';
+  document.getElementById('clinicPhotoFile').value='';
+  document.getElementById('clinicPhotoPrev').textContent='Upload Photo';
+  renderAdminGallery();renderGallery();showToast('Clinic photo added!');
+}
+function saveGallery(){renderGallery();showToast('Gallery saved & updated!');}
+
+
+// ═══════════════════════════ ADMIN TREATMENTS ═══════════════════════════
+function renderTreatTable(){
+  document.getElementById('treatTbody').innerHTML = treatments.map(t=>`
+    <tr>
+      <td style="font-size:20px;text-align:center">${t.icon}</td>
+      <td><strong>${t.name}</strong></td>
+      <td style="color:var(--tl);font-size:12px;max-width:180px">${t.desc}</td>
+      <td><div style="display:flex;align-items:center;gap:5px"><span style="color:var(--tl);font-size:12px">₹</span><input class="pi" type="number" value="${t.price}" id="p${t.id}" onkeydown="if(event.key==='Enter')saveP(${t.id})"></div></td>
+      <td><button class="sv-btn" id="sb${t.id}" onclick="saveP(${t.id})">Save</button></td>
+      <td><button class="db-btn" onclick="delTreat(${t.id})">🗑</button></td>
+    </tr>`).join('');
+}
+function saveP(id){
+  const v=parseInt(document.getElementById(`p${id}`).value);
+  if(!isNaN(v)&&v>0){
+    treatments.find(t=>t.id===id).price=v;
+    renderServices();
+    const b=document.getElementById(`sb${id}`);
+    b.textContent='✓';b.classList.add('ok');
+    setTimeout(()=>{b.textContent='Save';b.classList.remove('ok');},1800);
+    showToast('Price updated!');
+  }
+}
+function delTreat(id){
+  if(confirm('Delete this treatment?')){treatments=treatments.filter(t=>t.id!==id);renderTreatTable();renderServices();}
+}
+function addTreatment(){
+  const icon=document.getElementById('nIcon').value.trim()||'💊';
+  const name=document.getElementById('nName').value.trim();
+  const desc=document.getElementById('nDesc').value.trim();
+  const price=parseInt(document.getElementById('nPrice').value);
+  if(!name||isNaN(price)){showToast('Fill name and price');return;}
+  treatments.push({id:nxtId++,icon,name,desc:desc||'Expert treatment.',price});
+  ['nIcon','nName','nDesc','nPrice'].forEach(id=>document.getElementById(id).value='');
+  renderTreatTable();renderServices();showToast('Treatment added!');
+}
+function saveAll(){renderServices();closeAdmin();showToast('✦ Website updated successfully!');}
+
+// ═══════════════════════════ APPOINTMENTS ═══════════════════════════
+function renderAppts(){
+  const filtered = apptFilter==='all' ? appointments : appointments.filter(a=>a.status===apptFilter);
+  const stats = {total:appointments.length,new:appointments.filter(a=>a.status==='new').length,confirmed:appointments.filter(a=>a.status==='confirmed').length,done:appointments.filter(a=>a.status==='done').length};
+  document.getElementById('apptStats').innerHTML=`
+    <div class="appt-stat"><div class="appt-stat-n">${stats.total}</div><div class="appt-stat-l">Total</div></div>
+    <div class="appt-stat"><div class="appt-stat-n" style="color:var(--success)">${stats.new}</div><div class="appt-stat-l">New</div></div>
+    <div class="appt-stat"><div class="appt-stat-n" style="color:#1565C0">${stats.confirmed}</div><div class="appt-stat-l">Confirmed</div></div>
+    <div class="appt-stat"><div class="appt-stat-n" style="color:#6A1B9A">${stats.done}</div><div class="appt-stat-l">Done</div></div>`;
+  if(!filtered.length){
+    document.getElementById('apptTbody').innerHTML=`<tr><td colspan="8"><div class="no-appts">No appointments yet 📋<br><small>Bookings will appear here automatically</small></div></td></tr>`;
+    return;
+  }
+  document.getElementById('apptTbody').innerHTML=filtered.map(a=>`
+    <tr>
+      <td><strong>#${a.id}</strong></td>
+      <td>${a.name}</td>
+      <td><a href="tel:${a.phone}" style="color:var(--b400);text-decoration:none">${a.phone}</a></td>
+      <td>${a.treatment}</td>
+      <td>${a.date||'—'}</td>
+      <td>${a.time||'—'}</td>
+      <td><span class="badge badge-${a.status}">${a.status.toUpperCase()}</span></td>
+      <td style="white-space:nowrap">
+        ${a.status==='new'?`<button class="st-btn st-conf" onclick="setApptStatus(${a.id},'confirmed')">Confirm</button>`:''}
+        ${a.status==='confirmed'?`<button class="st-btn st-done" onclick="setApptStatus(${a.id},'done')">Done</button>`:''}
+        <button class="st-btn st-del" onclick="delAppt(${a.id})">✕</button>
+        <a href="https://wa.me/91${a.phone.replace(/\D/g,'')}?text=Hello%20${encodeURIComponent(a.name)}%2C%20your%20appointment%20at%20Teja%20Reddy%20Skin%20Clinic%20is%20confirmed." target="_blank" style="font-size:11px;color:#25D366;text-decoration:none;margin-left:4px">💬</a>
+      </td>
+    </tr>`).join('');
+}
+function setApptStatus(id,status){
+  const a=appointments.find(x=>x.id===id);
+  if(a){a.status=status;renderAppts();showToast(`Appointment ${status}!`);}
+}
+function delAppt(id){
+  if(confirm('Delete this appointment?')){appointments=appointments.filter(a=>a.id!==id);renderAppts();}
+}
+function filterAppts(f,btn){
+  apptFilter=f;
+  document.querySelectorAll('.af-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderAppts();
+}
+
+// ═══════════════════════════ BOOKING FORM ═══════════════════════════
+function submitAppointment(method){
+  const name=document.getElementById('f_name').value.trim();
+  const phone=document.getElementById('f_phone').value.trim();
+  const treatment=document.getElementById('f_treatment').value;
+  const date=document.getElementById('f_date').value;
+  const time=document.getElementById('f_time').value;
+  const problem=document.getElementById('f_problem').value.trim();
+  if(!name||!phone){showToast('Please enter your name and phone number');return;}
+
+  if(method==='whatsapp'){
+    const msg=`Hello Doctor,\n\nAppointment Request:\nName: ${name}\nPhone: ${phone}\nTreatment: ${treatment}\nDate: ${date||'Flexible'}\nTime: ${time||'Flexible'}\nProblem: ${problem||'Not specified'}\n\nPlease confirm my appointment at Teja Reddy Skin Clinic.`;
+    window.open(`https://wa.me/919505440175?text=${encodeURIComponent(msg)}`,'_blank');
+    showToast('Opening WhatsApp...');
+  } else {
+    appointments.push({id:nxtApptId++,name,phone,treatment,date,time,problem,status:'new',createdAt:new Date().toLocaleString('en-IN')});
+    showToast('✦ Appointment booked! We will call you to confirm.');
+    ['f_name','f_phone','f_date','f_time','f_problem'].forEach(id=>document.getElementById(id).value='');
+  }
+}
+
+// ═══════════════════════════ LOGO ═══════════════════════════
+function uploadLogo(e){
+  const f=e.target.files[0];if(!f)return;
+  const reader=new FileReader();
+  reader.onload=ev=>{
+    logoData=ev.target.result;
+    // admin preview
+    const img=document.getElementById('adminLogoPreviewImg');
+    img.src=logoData;img.style.display='block';
+    document.getElementById('adminLogoTxt').style.display='none';
+    // nav
+    const navImg=document.getElementById('navLogoImg');
+    navImg.src=logoData;navImg.style.display='block';
+    document.getElementById('navLogoText').style.display='none';
+    showToast('Logo updated!');
+  };
+  reader.readAsDataURL(f);
+}
+
+// ═══════════════════════════ LOGIN ═══════════════════════════
+function openLogin(){
+  document.getElementById('loginOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+  setTimeout(()=>document.getElementById('loginUser').focus(),100);
+}
+function closeLogin(){
+  document.getElementById('loginOverlay').classList.remove('open');
+  document.body.style.overflow='';
+  document.getElementById('loginErr').style.display='none';
+}
+function doLogin(){
+  const u=document.getElementById('loginUser').value.trim();
+  const p=document.getElementById('loginPass').value;
+  if(u===ADMIN_USER&&p===ADMIN_PASS){
+    isLoggedIn=true;closeLogin();openAdmin();
+  } else {
+    document.getElementById('loginErr').style.display='block';
+    document.getElementById('loginPass').value='';
+  }
+}
+function doLogout(){isLoggedIn=false;closeAdmin();showToast('Logged out successfully');}
+
+function openAdmin(){
+  if(!isLoggedIn){openLogin();return;}
+  renderTreatTable();renderAppts();renderAdminGallery();
+  document.getElementById('adminOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeAdmin(){
+  document.getElementById('adminOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+function switchTab(name,btn){
+  document.querySelectorAll('.ap-section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.ap-tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  btn.classList.add('active');
+  if(name==='appointments')renderAppts();
+  if(name==='gallery')renderAdminGallery();
+}
+
+// ═══════════════════════════ AI CHAT ═══════════════════════════
+function toggleChat(){document.getElementById('chatPopup').classList.toggle('open');}
+function pickOpt(btn){
+  document.getElementById('cpOpts')?.remove();
+  document.getElementById('cpIn').value=btn.textContent.trim().slice(2).trim();
+  sendMsg();
+}
+function addChatMsg(role,html){
+  const b=document.getElementById('cpBody');
+  const d=document.createElement('div');
+  d.className=role==='user'?'cp-um':'cp-bm';
+  d.innerHTML=html;b.appendChild(d);
+  b.scrollTop=b.scrollHeight;
+}
+function showTyping(){
+  const b=document.getElementById('cpBody');
+  const d=document.createElement('div');
+  d.id='cpTyping';d.className='cp-typing-ind';
+  d.innerHTML='<span></span><span></span><span></span>';
+  b.appendChild(d);b.scrollTop=b.scrollHeight;
+}
+function hideTyping(){document.getElementById('cpTyping')?.remove();}
+
+// ── SMART LOCAL AI ENGINE ─────────────────────────────────────────────────────
+// Works 100% offline — no API key needed — keyword + Telugu/English match
+const aiKnowledge = [
+  {
+    keys:['pimple','acne','pimples','pimplus','blackhead','whitehead','mukhamu','mukham','face spots','face pai','pustule','breakout'],
+    tel:['pimple','mukhamu pai','face pai spots'],
+    treatment:'Skin Care',
+    response_en:"This sounds like it could be Acne Vulgaris. This is very common and completely treatable! Dr. Teja Reddy specialises in acne treatment with chemical peels and prescription creams.",
+    response_te:"Idi Acne (pimples) kaavachchu — chala common ga untundi, worry avakandi! Dr. Teja Reddy garu chemical peel treatment tho ee problem fix chesthaaru."
+  },
+  {
+    keys:['hair fall','hair loss','falling hair','bald','thinning','dandruff','scalp','hairfall','jaadu','jaadupadi','tellu','nalla jaadu','prp'],
+    tel:['jaadu','hair fall','jaadu padutundi'],
+    treatment:'Hair Treatments',
+    response_en:"This sounds like it could be Alopecia or stress-related hair fall. Dr. Teja Reddy offers PRP therapy and advanced scalp treatments that give excellent results.",
+    response_te:"Idi hair fall problem kaavachchu — stress or hormonal issue valla vacchi untundi. Dr. garu PRP therapy chesthaaru, chala mandi patients ki chala improvement vasthundi!"
+  },
+  {
+    keys:['laser','hair removal','unwanted hair','dark spot','pigment','tattoo','scar','resurfacing','skin tone','glowing','glow'],
+    tel:['laser','ped','dark spots','pigmentation'],
+    treatment:'Laser Therapy',
+    response_en:"Laser treatment could be a great option for you! Dr. Teja Reddy uses advanced laser technology for hair removal, dark spots, and skin resurfacing with excellent results.",
+    response_te:"Laser treatment meeru problem ki perfect ga work avutundi! Dr. garu latest laser technology use chesthaaru — dark spots, unwanted hair anni fix avuthai."
+  },
+  {
+    keys:['allergy','rash','itching','itchy','urticaria','hives','eczema','psoriasis','redness','swelling','allergic','skin reaction','reaction','red patch','dry skin','flaky','eruption'],
+    tel:['allergy','dadu','nerpu','machu','dabhulu','manchullu','daabhu','khujli'],
+    treatment:'Allergy Care',
+    response_en:"This sounds like it could be a skin allergy or contact dermatitis. Dr. Teja Reddy does patch testing and provides complete allergy treatment plans.",
+    response_te:"Idi skin allergy kaavachchu — patch test chesthaaru, exact cause telusukuni treatment plan ichhaaru. Jokingly — aa allergy ki allergy vasthundi — chak chak finish!"
+  },
+  {
+    keys:['vitiligo','white patch','white spots','safed','తెల్లమచ్చ'],
+    tel:['teella manchalu','white spots'],
+    treatment:'Skin Care',
+    response_en:"White patches could be Vitiligo — this needs proper evaluation. Dr. Teja Reddy provides comprehensive vitiligo treatment including light therapy.",
+    response_te:"White patches Vitiligo kaavachchu — idi detailed evaluation kavali. Dr. garu light therapy tho treat chesthaaru."
+  },
+  {
+    keys:['cost','price','fee','charges','how much','enta','entha','fees','rate','amount','consultation','charge'],
+    treatment:null,
+    response_en:`Here are our current treatment prices:\n${()=>treatments.map(t=>`• ${t.name}: ₹${t.price} onwards`).join('\n')}\n\nFor a detailed quote, please book a consultation with Dr. Teja Reddy.`,
+    response_te:"Meeru direct ga phone cheyandi — +91 9505440175 — exact price cheppisthaaru. General ga consultation ₹500 nunchi start avutundi!"
+  },
+  {
+    keys:['timing','time','open','close','hours','ela','elanti','morning','evening','sunday','working'],
+    treatment:null,
+    response_en:"Clinic timings: Mon–Sat 9:00 AM–1:00 PM & 5:00–9:00 PM. Sunday by appointment only. Call +91 9505440175 to confirm.",
+    response_te:"Clinic timings: Monday to Saturday — 9 AM to 1 PM, 5 PM to 9 PM. Sunday appointment tho vasthe chusthaaru. Phone: +91 9505440175"
+  },
+  {
+    keys:['address','location','where','ekkada','maps','directions','map','near','landmark','viihara','ngo','bhavani'],
+    treatment:null,
+    response_en:"We are located beside Viihara Grand Hotel, NGO's Colony Main Road, Bhavani Nagar, Hanumakonda. Easy to find!",
+    response_te:"Address: Viihara Grand Hotel pakkana, NGO's Colony Main Road, Bhavani Nagar, Hanumakonda. Maps lo easy ga kanipistundi!"
+  }
+];
+
+function detectLang(txt){
+  // Telugu unicode range
+  return /[\u0C00-\u0C7F]/.test(txt)||
+    /\b(naa|meeru|mee|undi|untundi|vasthundi|cheyandi|kaadu|ledhu|anni|idi|adi|ela|entha|enta|chala|cheppandi|problem|face pai|jaadu|manchalu|daabhu|khujli|worry|nakku|maku)\b/i.test(txt)?'te':'en';
+}
+
+function smartAIReply(txt){
+  const lower=txt.toLowerCase();
+  const lang=detectLang(txt);
+
+  // Find best matching knowledge entry
+  let best=null;let bestScore=0;
+  for(const k of aiKnowledge){
+    let score=0;
+    for(const kw of k.keys){if(lower.includes(kw))score+=kw.length;}
+    if(k.tel){for(const kw of k.tel){if(lower.includes(kw))score+=kw.length*1.5;}}
+    if(score>bestScore){bestScore=score;best=k;}
+  }
+
+  // greeting / general fallback
+  if(bestScore===0){
+    if(/\b(hi|hello|namaste|namaskar|good|hii|hey)\b/i.test(lower)||lower.length<8){
+      return{
+        text:lang==='te'?"Namaste! 😊 Meeru skin, hair, laser, or allergy problem gurinchi cheppandi — nenu help chesthaanu. Meeru specific ga describe cheyandi!":"Namaste! 😊 Please describe your skin, hair, laser, or allergy concern — I'll guide you to the right treatment!",
+        treatment:null
+      };
+    }
+    return{
+      text:lang==='te'?"Meeru problem better ga describe cheyandi — example: 'face pai pimples', 'hair fall', 'skin allergy' — nenu exact treatment suggest chesthaanu! 😊":"Could you describe your concern a bit more? E.g. 'pimples on face', 'hair fall', 'skin rash' — I'll suggest the right treatment! 😊",
+      treatment:null
+    };
+  }
+
+  // Price query — dynamic
+  if(best.keys.includes('cost')||best.keys.includes('price')||best.keys.includes('fee')){
+    const priceList=treatments.map(t=>`• ${t.name}: ₹${t.price} onwards`).join('\n');
+    return{
+      text:lang==='te'
+        ?`Clinic lo ee treatments available:\n\n${priceList}\n\nDetailed consultation ki Dr. Teja Reddy ni book cheyandi!`
+        :`Here are our current prices:\n\n${priceList}\n\nFor a detailed consultation, please book an appointment!`,
+      treatment:null
+    };
+  }
+
+  const txt_reply=lang==='te'?(best.response_te||best.response_en):best.response_en;
+  return{text:txt_reply, treatment:best.treatment};
+}
+
+function sendMsg(){
+  if(isChatTyping)return;
+  const inp=document.getElementById('cpIn');
+  const txt=inp.value.trim();if(!txt)return;
+  inp.value='';
+  document.getElementById('cpOpts')?.remove();
+  addChatMsg('user',txt);
+  isChatTyping=true;showTyping();
+
+  // Simulate thinking delay (0.8–1.4s)
+  const delay=800+Math.random()*600;
+  setTimeout(()=>{
+    hideTyping();isChatTyping=false;
+    const {text,treatment}=smartAIReply(txt);
+
+    if(treatment){
+      const t=treatments.find(x=>x.name===treatment)||treatments[0];
+      const html=`<div>${text}</div>
+        <div class="cp-rec">
+          <div class="cp-rt">✦ Recommended for you</div>
+          <div class="cp-rr"><span>${t.name}</span><span class="cp-rp">₹${t.price.toLocaleString('en-IN')} onwards</span></div>
+          <button class="cp-book-now" onclick="window.location.href='#book'">📅 Book Appointment</button>
+          <a href="https://wa.me/919505440175?text=Hello%20Doctor%2C%20I%20need%20${encodeURIComponent(t.name)}%20treatment." target="_blank" style="display:block;text-align:center;margin-top:7px;font-size:11px;color:#25D366;text-decoration:none;font-weight:500">💬 Book via WhatsApp</a>
+        </div>`;
+      addChatMsg('bot',html);
+    } else {
+      addChatMsg('bot',text.replace(/\n/g,'<br>'));
+    }
+  },delay);
+}
+
+function previewClinicFile(input){
+  const f=input.files[0];if(!f)return;
+  const reader=new FileReader();
+  reader.onload=e=>{clinicPhotoFile=e.target.result;document.getElementById('clinicPhotoPrev').textContent=f.name.slice(0,18);};
+  reader.readAsDataURL(f);
+}
+
+// ═══════════════════════════ TOAST ═══════════════════════════
+function showToast(msg,dur=2600){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),dur);
+}
+
+// ═══════════════════════════ NAV SCROLL ═══════════════════════════
+window.addEventListener('scroll',()=>{
+  document.getElementById('mainNav').style.boxShadow=window.scrollY>20?'0 4px 24px rgba(92,53,32,.1)':'none';
+});
+
+// ═══════════════════════════ INIT ═══════════════════════════
+renderServices();
+renderGallery();
+</script>
+</body>
+</html>
